@@ -1,0 +1,11 @@
+id,date,cloud_provider,service,team,env,cost_usd
+SPN-1020,2025-03-03,GCP,BigQuery,Analytics,prod,1042.99
+SPN-1019,2025-02-26,AWS,ECS,Web,prod,319.78
+SPN-1018,2025-02-14,GCP,Cloud Storage,Analytics,staging,76.50
+SPN-1017,2025-02-02,AWS,RDS,Finance,prod,505.12
+SPN-1016,2025-01-12,GCP,Compute Engine,Web,dev,117.93
+SPN-1015,2025-01-03,AWS,S3,Platform,prod,244.19
+SPN-1014,2025-01-01,GCP,CloudSQL,Finance,prod,689.34
+SPN-1013,2024-12-11,AWS,Lambda,CoreAPI,dev,18.65
+SPN-1012,2024-12-02,GCP,BigQuery,Analytics,staging,422.77
+SPN-1011,2024-12-01,AWS,EC2,Platform,prod,1348.22

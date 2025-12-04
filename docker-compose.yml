@@ -1,0 +1,28 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: cloud-spend-backend:latest
+    container_name: cloud-spend-backend
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - PORT=4123
+    ports:
+      - "4123:4123"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    image: cloud-spend-frontend:latest
+    container_name: cloud-spend-frontend
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - API_BASE=http://backend:4123
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
